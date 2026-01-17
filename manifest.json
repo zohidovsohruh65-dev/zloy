@@ -1,0 +1,8 @@
+{
+  "name": "Clicker App",
+  "short_name": "Clicker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050914",
+  "theme_color": "#050914"
+}

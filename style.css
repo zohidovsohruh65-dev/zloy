@@ -1,0 +1,58 @@
+body {
+    background: #050914;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.app {
+    background: #0d1327;
+    padding: 20px;
+    width: 320px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 0 25px black;
+}
+
+h1, h2 {
+    color: #4aa3ff;
+}
+
+.counter span {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.click-btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    background: #1e90ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    margin: 15px 0;
+}
+
+.shop button {
+    width: 100%;
+    padding: 10px;
+    background: #2ecc71;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+ul {
+    text-align: left;
+    padding-left: 15px;
+}
+
+li {
+    color: #f1c40f;
+}

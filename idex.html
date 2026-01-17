@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Clicker App</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>🖱️ Clicker</h1>
+
+    <div class="counter">
+        <p>Клики</p>
+        <span id="clicks">0</span>
+    </div>
+
+    <button class="click-btn" onclick="clickBtn()">КЛИК</button>
+
+    <div class="shop">
+        <h2>🛒 Магазин</h2>
+        <p>Сила клика: <b>+<span id="power">1</span></b></p>
+        <p>Цена буста: <b><span id="price">10</span></b></p>
+        <button onclick="buyBoost()">Купить буст</button>
+    </div>
+
+    <div class="ach">
+        <h2>🏆 Достижения</h2>
+        <ul id="achList"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+}
+</script>
+
+</body>
+</html>
